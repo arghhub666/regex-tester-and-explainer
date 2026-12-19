@@ -1,5 +1,7 @@
 # Regex Tester and Explainer
 
+[![CI](https://github.com/arghhub666/regex-tester-and-explainer/actions/workflows/ci.yml/badge.svg)](https://github.com/arghhub666/regex-tester-and-explainer/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE) [![Agensi](https://img.shields.io/badge/Agensi-free_skill-7c3aed)](https://agensi.io/skills/regex-tester-and-explainer)
+
 A free AI-agent skill that tests a regular expression against your own
 sample text, shows exactly what matched and where, explains each part
 of the pattern in plain words, and warns about patterns that can run
@@ -36,3 +38,19 @@ Pattern `\d{4}-\d{2}-\d{2}` against
 matches, `2026-12-19` at position 4-14 and `2027-01-05` at position
 23-33. The day-first date does not match, which is correct for this
 pattern.
+
+## What's inside
+
+This repository contains the complete free skill package:
+
+- `SKILL.md`
+- `scripts/regex_test.py`
+- `references/patterns.md`
+- `LICENSE` - MIT License
+- `.github/workflows/ci.yml` - automated checks that run on every push
+
+The same skill is also listed for free on Agensi: https://agensi.io/skills/regex-tester-and-explainer
+
+## License
+
+[MIT](LICENSE). Copyright (c) 2026 ARGH.
